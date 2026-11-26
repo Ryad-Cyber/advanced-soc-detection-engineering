@@ -1,0 +1,21 @@
+{
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 0
+  },
+  "mappings": {
+    "properties": {
+      "@timestamp": {"type": "date"},
+      "EventID": {"type": "integer"},
+      "Channel": {"type": "keyword"},
+      "Computer": {"type": "keyword"},
+      "TargetUserName": {"type": "keyword"},
+      "IpAddress": {"type": "ip"},
+      "LogonType": {"type": "integer"},
+      "Image": {"type": "keyword"},
+      "CommandLine": {"type": "keyword"},
+      "ParentImage": {"type": "keyword"},
+      "Message": {"type": "text"}
+    }
+  }
+}

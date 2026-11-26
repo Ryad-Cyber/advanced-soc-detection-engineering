@@ -1,0 +1,15 @@
+11/26/2026-18:26:26.554550  [**] [1:1000002:1] SOC - Synthetic Threat Intelligence Domain [**] [Classification: (null)] [Priority: 3] {UDP} 192.0.2.50:53001 -> 192.0.2.10:53
+11/26/2026-18:26:26.554726  [**] [1:1000002:1] SOC - Synthetic Threat Intelligence Domain [**] [Classification: (null)] [Priority: 3] {UDP} 192.0.2.50:53002 -> 192.0.2.10:53
+11/26/2026-18:26:26.554868  [**] [1:1000002:1] SOC - Synthetic Threat Intelligence Domain [**] [Classification: (null)] [Priority: 3] {UDP} 192.0.2.50:53003 -> 192.0.2.10:53
+11/26/2026-18:26:26.555147  [**] [1:1000002:1] SOC - Synthetic Threat Intelligence Domain [**] [Classification: (null)] [Priority: 3] {UDP} 192.0.2.50:53005 -> 192.0.2.10:53
+11/26/2026-18:26:26.555839  [**] [1:1000003:1] SOC - ICMP Echo Request [**] [Classification: (null)] [Priority: 3] {ICMP} 198.51.100.25:8 -> 192.0.2.10:0
+11/26/2026-18:26:26.555006  [**] [1:1000002:1] SOC - Synthetic Threat Intelligence Domain [**] [Classification: (null)] [Priority: 3] {UDP} 192.0.2.50:53004 -> 192.0.2.10:53
+11/26/2026-18:26:26.554240  [**] [1:1000002:1] SOC - Synthetic Threat Intelligence Domain [**] [Classification: (null)] [Priority: 3] {UDP} 192.0.2.50:53000 -> 192.0.2.10:53
+11/26/2026-18:26:26.555564  [**] [1:1000002:1] SOC - Synthetic Threat Intelligence Domain [**] [Classification: (null)] [Priority: 3] {UDP} 192.0.2.50:53008 -> 192.0.2.10:53
+11/26/2026-18:26:26.555424  [**] [1:1000002:1] SOC - Synthetic Threat Intelligence Domain [**] [Classification: (null)] [Priority: 3] {UDP} 192.0.2.50:53007 -> 192.0.2.10:53
+11/26/2026-18:26:26.556066  [**] [1:1000003:1] SOC - ICMP Echo Request [**] [Classification: (null)] [Priority: 3] {ICMP} 198.51.100.25:8 -> 192.0.2.10:0
+11/26/2026-18:26:26.556191  [**] [1:1000003:1] SOC - ICMP Echo Request [**] [Classification: (null)] [Priority: 3] {ICMP} 198.51.100.25:8 -> 192.0.2.10:0
+11/26/2026-18:26:26.555288  [**] [1:1000002:1] SOC - Synthetic Threat Intelligence Domain [**] [Classification: (null)] [Priority: 3] {UDP} 192.0.2.50:53006 -> 192.0.2.10:53
+11/26/2026-18:26:26.555701  [**] [1:1000002:1] SOC - Synthetic Threat Intelligence Domain [**] [Classification: (null)] [Priority: 3] {UDP} 192.0.2.50:53009 -> 192.0.2.10:53
+11/26/2026-18:26:26.556309  [**] [1:1000003:1] SOC - ICMP Echo Request [**] [Classification: (null)] [Priority: 3] {ICMP} 198.51.100.25:8 -> 192.0.2.10:0
+11/26/2026-18:26:26.556421  [**] [1:1000003:1] SOC - ICMP Echo Request [**] [Classification: (null)] [Priority: 3] {ICMP} 198.51.100.25:8 -> 192.0.2.10:0

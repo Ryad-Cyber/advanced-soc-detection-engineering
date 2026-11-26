@@ -1,0 +1,66 @@
+{
+    "type": "bundle",
+    "id": "bundle--0204823b-b7fd-4192-822d-269c1f2fbd53",
+    "objects": [
+        {
+            "type": "identity",
+            "spec_version": "2.1",
+            "id": "identity--57b1bb79-da33-4725-9fba-55f3962d7236",
+            "created": "2026-11-26T18:39:24.409447Z",
+            "modified": "2026-11-26T18:39:24.409447Z",
+            "name": "Advanced SOC",
+            "identity_class": "organization"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--8d52bfcf-371f-4803-a5a1-c28937c929a8",
+            "created_by_ref": "identity--57b1bb79-da33-4725-9fba-55f3962d7236",
+            "created": "2026-11-26T18:39:24.40966Z",
+            "modified": "2026-11-26T18:39:24.40966Z",
+            "name": "Suspicious authentication IP",
+            "pattern": "[ipv4-addr:value = '192.0.2.50']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-11-26T18:39:24.40966Z",
+            "labels": [
+                "synthetic-test"
+            ],
+            "confidence": 80
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--1ff04caf-594e-48fb-a88c-4979b45f0a10",
+            "created_by_ref": "identity--57b1bb79-da33-4725-9fba-55f3962d7236",
+            "created": "2026-11-26T18:39:24.414501Z",
+            "modified": "2026-11-26T18:39:24.414501Z",
+            "name": "Suspicious source IP",
+            "pattern": "[ipv4-addr:value = '198.51.100.25']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-11-26T18:39:24.414501Z",
+            "labels": [
+                "synthetic-test"
+            ],
+            "confidence": 80
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--9fa51256-60f7-448d-ac24-3d23fb7ea15c",
+            "created_by_ref": "identity--57b1bb79-da33-4725-9fba-55f3962d7236",
+            "created": "2026-11-26T18:39:24.415118Z",
+            "modified": "2026-11-26T18:39:24.415118Z",
+            "name": "Suspicious domain",
+            "pattern": "[domain-name:value = 'suspicious-login.example']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-11-26T18:39:24.415118Z",
+            "labels": [
+                "synthetic-test"
+            ],
+            "confidence": 80
+        }
+    ]
+}

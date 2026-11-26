@@ -1,0 +1,19 @@
+
+# Secrets and local credentials
+.env
+.env.*
+!.env.example
+soc-config.json
+processed.json
+*.pem
+*.key
+
+# Local environments and generated data
+.venv/
+__pycache__/
+shuffle-database/
+
+# Vendored third-party tools (not part of this project's own code)
+soar/shuffle/
+threat-intel/misp-docker/
+threat-intel/stix-taxii/medallion/

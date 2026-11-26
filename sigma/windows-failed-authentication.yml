@@ -1,0 +1,16 @@
+title: SOC Windows Failed Authentication
+id: 8c25e901-4a72-4b19-9100-000000000001
+status: experimental
+description: Detects failed Windows authentication events.
+author: Advanced SOC
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4625
+  condition: selection
+level: medium
+tags:
+  - attack.credential_access
+  - attack.t1110

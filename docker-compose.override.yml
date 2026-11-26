@@ -1,0 +1,29 @@
+services:
+  data-prepper:
+    image: opensearchproject/data-prepper:2.11.0
+    container_name: advanced-soc-data-prepper
+    environment:
+      - JAVA_OPTS=-Xms512m -Xmx1024m
+    volumes:
+      - ./otel/pipelines.yml:/usr/share/data-prepper/pipelines/pipelines.yaml:ro
+      - ./otel/data-prepper-config.yml:/usr/share/data-prepper/config/data-prepper-config.yaml:ro
+    ports:
+      - "127.0.0.1:4900:4900"
+    depends_on:
+      - opensearch
+    networks:
+      - soc-network
+
+  otel-collector:
+    image: otel/opentelemetry-collector-contrib:0.123.0
+    container_name: advanced-soc-otel-collector
+    command: ["--config=/etc/otelcol/config.yaml"]
+    volumes:
+      - ./otel/collector-config.yml:/etc/otelcol/config.yaml:ro
+    ports:
+      - "127.0.0.1:4317:4317"
+      - "127.0.0.1:4318:4318"
+    depends_on:
+      - data-prepper
+    networks:
+      - soc-network

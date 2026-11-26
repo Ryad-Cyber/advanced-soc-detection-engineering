@@ -1,0 +1,43 @@
+{
+    "settings":  {
+                     "number_of_shards":  1,
+                     "number_of_replicas":  0
+                 },
+    "mappings":  {
+                     "properties":  {
+                                        "rule_name":  {
+                                                          "type":  "keyword"
+                                                      },
+                                        "source_ip":  {
+                                                          "type":  "ip"
+                                                      },
+                                        "classification":  {
+                                                               "type":  "keyword"
+                                                           },
+                                        "severity":  {
+                                                         "type":  "keyword"
+                                                     },
+                                        "incident_id":  {
+                                                            "type":  "keyword"
+                                                        },
+                                        "username":  {
+                                                         "type":  "keyword"
+                                                     },
+                                        "misp_http_status":  {
+                                                                 "type":  "integer"
+                                                             },
+                                        "status":  {
+                                                       "type":  "keyword"
+                                                   },
+                                        "mitre_technique":  {
+                                                                "type":  "keyword"
+                                                            },
+                                        "priority":  {
+                                                         "type":  "keyword"
+                                                     },
+                                        "timestamp":  {
+                                                          "type":  "date"
+                                                      }
+                                    }
+                 }
+}
